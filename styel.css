@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 40px;
+}
+
+.container {
+    width: 600px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.math-box {
+    border: 1px solid #ccc;
+    padding: 20px;
+    width: fit-content;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select {
+    padding: 5px;
+    margin: 5px;
+}
+
+button {
+    padding: 6px 12px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#result {
+    margin-top: 10px;
+    font-weight: bold;
+    display: none; 
+}
